@@ -1,0 +1,29 @@
+,0
+Start,2020-01-02 00:00:00
+End,2024-12-31 00:00:00
+Period,1258 days 00:00:00
+Start Value,10000.0
+End Value,23510.769200418086
+Total Return [%],135.10769200418088
+Benchmark Return [%],244.0024442239722
+Max Gross Exposure [%],100.0
+Total Fees Paid,487.85380373460964
+Max Drawdown [%],24.842573911919892
+Max Drawdown Duration,221 days 00:00:00
+Total Trades,14
+Total Closed Trades,13
+Total Open Trades,1
+Open Trade PnL,650.0389585318117
+Win Rate [%],61.53846153846154
+Best Trade [%],61.34926947942344
+Worst Trade [%],-10.861362467363348
+Avg Winning Trade [%],15.539296605307825
+Avg Losing Trade [%],-4.526953161413575
+Avg Winning Trade Duration,76 days 21:00:00
+Avg Losing Trade Duration,21 days 00:00:00
+Profit Factor,4.1449946033291765
+Expectancy,989.2869416835595
+Sharpe Ratio,1.1079970396338563
+Calmar Ratio,1.1331579113103658
+Omega Ratio,1.2327832267737857
+Sortino Ratio,1.689853414808569
