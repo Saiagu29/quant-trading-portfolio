@@ -67,5 +67,3 @@ Transaction costs, market exposure and drawdown are important considerations whe
 Create and activate a Python virtual environment, install the dependencies from requirements.txt and execute backtest.py.
 
 The generated charts and performance metrics are saved in the results directory.
-
-This project was completed as an independent learning exercise with AI-assisted development. It does not involve live trading or investment recommendations.
